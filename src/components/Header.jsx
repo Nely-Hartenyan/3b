@@ -1,3 +1,5 @@
+import { NavLink  } from "react-router";
+
 function Header({ cartCount }) {
   return (
     <header className="bg-white shadow-sm">
@@ -10,13 +12,27 @@ function Header({ cartCount }) {
         <div className="flex items-center gap-6">
 
           <nav className="hidden gap-6 md:flex">
-            <a href="#" className="text-gray-600 hover:text-black">
+            < NavLink   to="/"
+             end
+        className={({ isActive }) =>
+          isActive
+            ? "font-bold text-blue-600"
+            : "text-gray-600 hover:text-blue-500"
+        }
+            >
               Home
-            </a>
+            </ NavLink  >
 
-            <a href="#products" className="text-gray-600 hover:text-black">
-              Products
-            </a>
+            < NavLink  to='/about'
+             end
+        className={({ isActive }) =>
+          isActive
+            ? "font-bold text-blue-600"
+            : "text-gray-600 hover:text-blue-500"
+        }
+             >
+              About
+            </ NavLink  >
           </nav>
 
           <div className="rounded-full bg-black px-4 py-2 text-sm font-medium text-white">
