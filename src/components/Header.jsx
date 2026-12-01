@@ -33,6 +33,16 @@ function Header({ cartCount }) {
              >
               About
             </ NavLink  >
+            < NavLink  to='/dashboard'
+             end
+        className={({ isActive }) =>
+          isActive
+            ? "font-bold text-blue-600"
+            : "text-gray-600 hover:text-blue-500"
+        }
+             >
+              Dashboard
+            </ NavLink  >
           </nav>
 
           <div className="rounded-full bg-black px-4 py-2 text-sm font-medium text-white">
